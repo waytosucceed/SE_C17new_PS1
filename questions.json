@@ -1,0 +1,170 @@
+{
+  "heading": "SE6_Computation With Decimals",
+  "topics": [
+    {
+        "heading": "Computation With Decimals",
+        "questions": [
+          {
+    "questionNo": 1,
+    "question": [
+      "Fill in the correct number of zeros to make the following statement correct.<br>0.00625 ÷ 1______ = 0.000625"
+    ],
+    "input": [""],
+    "answer": ["0"]
+  },{
+    "questionNo": 2,
+    "question": [
+      "Fill in the correct number of zeros to make the following statement correct.<br>320 ÷ 1______ = 0.0032"
+    ],
+    "input": [""],
+    "answer": ["00000"]
+  },{
+    "questionNo": 3,
+    "question": [
+      "What is the total number of decimal places in: 21 × 6.7891<br> Answer: ______"
+    ],
+    "input": [""],
+    "answer": ["4"]
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "What is the total number of decimal places in: 2.70 × 10.3<br>Answer: ______"
+    ],
+    "input": [""],
+    "answer": ["3"]
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "What is the total number of decimal places in: 0.00209 × 0.0064<br>Answer: ______"
+    ],
+    "input": [""],
+    "answer": ["9"]
+  },
+          {
+    "questionNo": 6,
+    "question": [
+      "Fill in the correct number of zeros to make the following statement correct.<br>56.321 × 1______ = 5632.1"
+    ],
+    "input": [ ""],
+    "answer": ["00"]
+  },
+    {
+    "questionNo": 7,
+    "question": [
+      "What is the total number of decimal places in: 0.003 × 3<br> Answer: ______"
+    ],
+    "input": [""],
+    "answer": ["3"]
+  },
+          {
+    "questionNo": 8,
+    "question": [
+      "What is the sum of 2.08 and 0.922?"
+    ],
+    "options": [
+      { "text": "2.902" },
+      { "text": "3.002" },
+      { "text": "3.0" },
+      { "text": "2.902" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "What is the result of adding 0.145 to 0.855?"
+    ],
+    "options": [
+      { "text": "1.000" },
+      { "text": "0.990" },
+      { "text": "1.010" },
+      { "text": "1.100" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "What is the result of subtracting 0.264 from 2.000?"
+    ],
+    "options": [
+      { "text": "1.730" },
+      { "text": "1.740" },
+      { "text": "1.736" },
+      { "text": "1.735" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "Subtract 0.101 from 0.303."
+    ],
+    "options": [
+      { "text": "0.2" },
+      { "text": "0.202" },
+      { "text": "0.2001" },
+      { "text": "0.2000" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "Calculate the product of 0.0023 and 0.0011."
+    ],
+    "options": [
+      { "text": "0.00002530" },
+      { "text": "0.00000253" },
+      { "text": "0.00025300" },
+      { "text": "0.00253000" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "Divide 1.234 by 0.002."
+    ],
+    "options": [
+      { "text": "680.234" },
+      { "text": "627.12" },
+      { "text": "620.12" },
+      { "text": "617" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "If you multiply 2.5 by 0.008, what is the product?"
+    ],
+    "options": [
+      { "text": "0.021" },
+      { "text": "0.2" },
+      { "text": "0.002" },
+      { "text": "0.02" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "What is the result of dividing 9.9 by 0.22?"
+    ],
+    "options": [
+      { "text": "0.45" },
+      { "text": "4.5" },
+      { "text": "450" },
+      { "text": "45" }
+    ],
+    "answer": 3
+  }
+        ]
+
+        
+      }
+  ]
+}
